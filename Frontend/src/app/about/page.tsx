@@ -7,7 +7,7 @@ import { ABOUT_ME, WHY_DRIVES_ME, SOCIAL_BUTTONS } from "../about/utils/utils";
 const About = () => {
   return (
     <div>
-      <div className="flex flex-col py-4 md:py-8 lg:px-24 lg:py-16 gap-2 lg:gap-4 mx-auto w-full bg-linear-to-r from-[#ccd5ae] to-white !pt-40">
+      <div className="flex flex-col py-4 md:py-8 lg:px-20 lg:py-16 gap-2 lg:gap-4 mx-auto w-full bg-linear-to-r from-[#ccd5ae] to-white !pt-32">
         <div className="flex flex-row mx-2">
           <div className="text-2xl md:text-4xl lg:text-6xl font-black text-black tracking-tighter leading-[1.2]">
             👋{" "}

@@ -99,9 +99,15 @@ export default function ContactUs({
       if (onSubmit) {
         await onSubmit(form);
       } else {
-        // Placeholder: replace with a real request, e.g.
-        // await fetch("/api/contact", { method: "POST", body: JSON.stringify(form) });
-        await new Promise((resolve) => setTimeout(resolve, 900));
+        const response = await fetch(`${process.env.NEXT_PUBLIC_BACKEND_HOSTING_DOMAIN}/api/contact`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(form),
+        });
+
+        if (!response.ok) {
+          throw new Error("Unable to send contact message.");
+        }
       }
       setStatus("sent");
       setForm(EMPTY_FORM);
